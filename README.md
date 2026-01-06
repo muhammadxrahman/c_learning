@@ -1,0 +1,1 @@
+Collection of various C snippets while learning as I'm starting to develop an interest in systems programming.

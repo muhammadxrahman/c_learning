@@ -1,0 +1,11 @@
+# ignore all files with no extension (executables)
+*
+!*/
+!*.*
+!Makefile
+
+# allow
+!*.c
+!*.h
+!.gitignore
+!README.md
